@@ -1,0 +1,67 @@
+
+  {
+    "id": 1,
+    "title": "Workspace",
+    "url": "/workspace",
+    "children": [
+      {
+        "id": 2,
+        "title": "Getting Started",
+        "url": "/workspace/getting-started"
+      },
+      {
+        "id": 3,
+        "title": "Engineering",
+        "url": "/workspace/engineering",
+        "children": [
+          {
+            "id": 4,
+            "title": "Frontend",
+            "url": "/workspace/engineering/frontend",
+            "children": [
+              {
+                "id": 5,
+                "title": "React Guidelines",
+                "url": "/workspace/engineering/frontend/react-guidelines"
+              },
+              {
+                "id": 6,
+                "title": "Design System",
+                "url": "/workspace/engineering/frontend/design-system"
+              }
+            ]
+          },
+          {
+            "id": 7,
+            "title": "Backend",
+            "url": "/workspace/engineering/backend",
+            "children": [
+              {
+                "id": 8,
+                "title": "API Standards",
+                "url": "/workspace/engineering/backend/api-standards"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Product",
+        "url": "/workspace/product",
+        "children": [
+          {
+            "id": 10,
+            "title": "Roadmap",
+            "url": "/workspace/product/roadmap"
+          },
+          {
+            "id": 11,
+            "title": "User Research",
+            "url": "/workspace/product/user-research"
+          }
+        ]
+      }
+    ]
+  }
+
